@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domingos & Associados | Especialistas em PTR-Pesca</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap');
+        
+        :root {
+            --primary: #1a365d;
+            --secondary: #2c5282;
+            --accent: #ecc94b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, .font-serif {
+            font-family: 'Merriweather', serif;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(26, 54, 93, 0.9), rgba(26, 54, 93, 0.9)), 
+                        url('https://images.unsplash.com/photo-1516939884455-1445c8652f83?auto=format&fit=crop&q=80&w=1920') no-repeat center center;
+            background-size: cover;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navegação -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-balance-scale text-2xl text-blue-900"></i>
+                <span class="text-xl font-bold text-blue-900 uppercase tracking-wider">Domingos & Associados</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase">
+                <a href="#inicio" class="hover:text-blue-700 transition">Início</a>
+                <a href="#requisitos" class="hover:text-blue-700 transition">Requisitos</a>
+                <a href="#pagamento" class="hover:text-blue-700 transition">Pagamento</a>
+                <a href="#contacto" class="bg-blue-900 text-white px-4 py-2 rounded hover:bg-blue-800 transition">Consultar Agora</a>
+            </div>
+            <button class="md:hidden text-2xl" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero-gradient text-white py-24 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 tracking-tight">PTR-Pesca: Ação Judicial para Liberação</h1>
+            <p class="text-xl md:text-2xl mb-8 font-light italic opacity-90">Defendendo o direito dos pescadores da bacia do Rio Doce/ES.</p>
+            <div class="bg-blue-900/60 inline-block p-5 rounded-xl mb-8 border border-yellow-500/40 backdrop-blur-sm">
+                <p class="text-lg mb-1">Valor do Auxílio Mensal</p>
+                <p class="text-yellow-400 font-bold text-4xl">R$ 759,00</p>
+                <p class="text-xs mt-2 uppercase tracking-widest opacity-80">Meio Salário-Mínimo</p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#requisitos" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-4 px-8 rounded-lg shadow-lg transition">
+                    Verificar Requisitos
+                </a>
+                <a href="javascript:void(0)" onclick="openModal()" class="bg-white hover:bg-gray-100 text-blue-900 font-bold py-4 px-8 rounded-lg shadow-lg transition">
+                    Consulta por CPF
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Requisitos Técnicos -->
+    <section id="requisitos" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-blue-900 mb-4 font-serif">Quem tem direito ao PTR-Pesca?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">A liberação do benefício segue critérios rigorosos de validação pelo Ministério da Pesca e Aquicultura (MPA).</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- RGP -->
+                <div class="p-8 bg-gray-50 rounded-2xl border-b-4 border-blue-900 shadow-sm card-hover">
+                    <div class="text-blue-900 text-3xl mb-4"><i class="fas fa-id-card"></i></div>
+                    <h3 class="font-bold text-xl mb-3">RGP ou Protocolo</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        É necessário possuir RGP ativo ou ter realizado a solicitação de registro inicial <strong></strong>.
+                    </p>
+                </div>
+                <!-- Residência -->
+                <div class="p-8 bg-gray-50 rounded-2xl border-b-4 border-blue-900 shadow-sm card-hover">
+                    <div class="text-blue-900 text-3xl mb-4"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3 class="font-bold text-xl mb-3">48 Municípios</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Comprovação de residência fixa em um dos <strong>48 municípios atingidos</strong> na bacia do Rio Doce (ES), conforme delimitação oficial.
+                    </p>
+                </div>
+                <!-- Validação -->
+                <div class="p-8 bg-gray-50 rounded-2xl border-b-4 border-blue-900 shadow-sm card-hover">
+                    <div class="text-blue-900 text-3xl mb-4"><i class="fas fa-list-check"></i></div>
+                    <h3 class="font-bold text-xl mb-3">Listas do MPA</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        O beneficiário deve estar presente nas listas validadas pelo <strong>Ministério da Pesca e Aquicultura</strong> para elegibilidade.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalhes do Pagamento -->
+    <section id="pagamento" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6 font-serif">Cronograma de Pagamento</h2>
+                    <p class="text-blue-100 mb-8 text-lg">O Programa de Transferência de Renda prevê um suporte contínuo dividido parcelas mensais.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-yellow-500 text-blue-900 font-bold rounded-full h-8 w-8 flex items-center justify-center shrink-0">1</div>
+                            <div>
+                                <h4 class="font-bold text-xl">Primeiros 6 Meses</h4>
+                                <p class="text-blue-200">Pagamento mensal de meio salário-mínimo (R$ 759,00).</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-yellow-500 text-blue-900 font-bold rounded-full h-8 w-8 flex items-center justify-center shrink-0">2</div>
+                            <div>
+                                <h4 class="font-bold text-xl">12 Meses Finais</h4>
+                                <p class="text-blue-200">Continuidade do pagamento de meio salário-mínimo (R$ 759,00) após validações periódicas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/20">
+                        <h3 class="text-2xl font-bold mb-4 text-yellow-400"><i class="fas fa-exclamation-triangle mr-2"></i>Atenção: Acúmulo de Benefícios</h3>
+                        <p class="text-sm leading-relaxed mb-6">
+                            Conforme as normas vigentes, o <strong>PTR Pesca não possui previsão de acúmulo</strong> com outros benefícios federais (como Seguro Defeso no mesmo período ou auxílios similares). 
+                        </p>
+                        <p class="text-sm font-semibold text-blue-200 italic">
+                            * Nossa assessoria jurídica avalia a viabilidade de transição ou opção pelo benefício mais vantajoso para o seu caso.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 text-center bg-gray-50 border-y border-gray-200">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-blue-900 mb-4">Sua liberação está travada?</h2>
+            <p class="text-lg text-gray-600 mb-8">Atuamos com ações judiciais para garantir que o seu nome seja incluído nas listas de pagamento.</p>
+            <a href="https://wa.me/seunumeromock" class="inline-flex items-center gap-3 bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-10 rounded-full transition text-lg shadow-xl">
+                <i class="fab fa-whatsapp text-2xl"></i>
+                Análise Gratuita via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Formulário -->
+    <section id="contacto" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-2xl">
+            <div class="bg-white p-10 rounded-2xl shadow-2xl border border-gray-100">
+                <h2 class="text-3xl font-bold text-center text-blue-900 mb-8 font-serif">Inicie sua Ação Judicial</h2>
+                <form onsubmit="handleForm(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-2">CPF</label>
+                            <input type="text" placeholder="000.000.000-00" required class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-900 outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-2">Município (ES)</label>
+                            <input type="text" placeholder="Ex: Baixo Guandu" required class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-900 outline-none transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-gray-500 mb-2">Possui RGP ou Protocolo até 30/09/2024?</label>
+                        <select class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-900 outline-none transition bg-gray-50">
+                            <option>Sim, possuo RGP Ativo</option>
+                            <option>Sim, possuo Protocolo (antes de 30/09/2024)</option>
+                            <option>Não possuo / Solicitei depois do prazo</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-900 text-white font-bold py-4 rounded-lg hover:bg-blue-800 transition shadow-lg text-lg uppercase tracking-widest">
+                        Solicitar Análise Técnica
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-500 py-12">
+        <div class="container mx-auto px-6 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <h4 class="text-white font-bold text-lg mb-2">Domingos & Associados</h4>
+                <p class="text-xs">Especialistas em Direito Ambiental e Previdenciário na Bacia do Rio Doce.</p>
+            </div>
+            <div class="flex space-x-6 text-xl">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="text-xs">
+                &copy; 2024 Domingos & Associados. OAB/ES 00.000<br>
+                Termos de uso e proteção de dados (LGPD).
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Consulta -->
+    <div id="consultaModal" class="modal flex items-center justify-center p-6">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full relative shadow-2xl">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-2xl font-bold text-blue-900 mb-4 font-serif text-center">Consulta PTR-Pesca</h3>
+            <p class="text-gray-600 mb-6 text-center text-sm">Verifique se o seu CPF está nas listas validadas pelo MPA para o recebimento das parcelas de R$ 759,00.</p>
+            <input type="text" placeholder="Digite seu CPF" class="w-full px-4 py-4 rounded-xl border mb-4 focus:ring-2 focus:ring-blue-900 outline-none shadow-inner">
+            <button class="w-full bg-blue-900 text-white font-bold py-4 rounded-xl hover:bg-blue-800 transition shadow-lg">
+                Verificar Agora
+            </button>
+            <p class="text-[10px] text-gray-400 mt-4 text-center italic">Consulta baseada nos dados oficiais do Ministério da Pesca e Aquicultura.</p>
+        </div>
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById('consultaModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('consultaModal').style.display = 'none';
+        }
+
+        function handleForm(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            btn.innerText = "VERIFICANDO...";
+            btn.disabled = true;
+
+            setTimeout(() => {
+                alert("Dados recebidos! Nossa equipe jurídica analisará o seu registro até 30/09/2024 e entrará em contacto.");
+                btn.innerText = "SOLICITAR ANÁLISE TÉCNICA";
+                btn.disabled = false;
+                e.target.reset();
+            }, 1800);
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('consultaModal');
+            if (event.target == modal) closeModal();
+        }
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
